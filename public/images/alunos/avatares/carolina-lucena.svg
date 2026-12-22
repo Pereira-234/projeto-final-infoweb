@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Avatar ilustrado de carolina-lucena">
+  <defs>
+    <radialGradient id="bg-carolina-lucena" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#E39AA8"/>
+      <stop offset="100%" stop-color="#9D4D62"/>
+    </radialGradient>
+    <linearGradient id="skin-carolina-lucena" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#F1C8AC"/>
+      <stop offset="28%" stop-color="#DDA782"/>
+      <stop offset="100%" stop-color="#BE825E"/>
+    </linearGradient>
+    <clipPath id="clip-carolina-lucena">
+      <rect width="320" height="320" rx="0"/>
+    </clipPath>
+    <filter id="sh-carolina-lucena" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#140E24" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#clip-carolina-lucena)">
+    <!-- Background -->
+    <rect width="320" height="320" fill="url(#bg-carolina-lucena)"/>
+    <circle cx="64" cy="64" r="56" fill="#F8C8D2" opacity="0.16"/>
+    <circle cx="268" cy="92" r="42" fill="#F8C8D2" opacity="0.14"/>
+    <circle cx="250" cy="248" r="70" fill="#000000" opacity="0.08"/>
+
+    <!-- Character -->
+    <g filter="url(#sh-carolina-lucena)">
+      
+        <path d="M92 140 L228 140 L236 200 L84 200 Z" fill="#221510"/>
+        <!-- Left braid -->
+        <g fill="#221510">
+          <ellipse cx="94" cy="186" rx="12" ry="14"/>
+          <ellipse cx="91" cy="206" rx="11" ry="14"/>
+          <ellipse cx="93" cy="226" rx="10" ry="13"/>
+          <ellipse cx="90" cy="246" rx="10" ry="13"/>
+          <ellipse cx="92" cy="264" rx="9" ry="12"/>
+        </g>
+        <g fill="#3B2820">
+          <ellipse cx="94" cy="184" rx="9" ry="11"/>
+          <ellipse cx="91" cy="204" rx="8" ry="11"/>
+          <ellipse cx="93" cy="224" rx="8" ry="10"/>
+          <ellipse cx="90" cy="244" rx="7" ry="10"/>
+          <ellipse cx="92" cy="262" rx="7" ry="9"/>
+        </g>
+        <rect x="85" y="268" width="14" height="5" rx="2.5" fill="#E3BC61"/>
+        <!-- Right braid -->
+        <g fill="#221510">
+          <ellipse cx="226" cy="186" rx="12" ry="14"/>
+          <ellipse cx="229" cy="206" rx="11" ry="14"/>
+          <ellipse cx="227" cy="226" rx="10" ry="13"/>
+          <ellipse cx="230" cy="246" rx="10" ry="13"/>
+          <ellipse cx="228" cy="264" rx="9" ry="12"/>
+        </g>
+        <g fill="#3B2820">
+          <ellipse cx="226" cy="184" rx="9" ry="11"/>
+          <ellipse cx="229" cy="204" rx="8" ry="11"/>
+          <ellipse cx="227" cy="224" rx="8" ry="10"/>
+          <ellipse cx="230" cy="244" rx="7" ry="10"/>
+          <ellipse cx="228" cy="262" rx="7" ry="9"/>
+        </g>
+        <rect x="221" y="268" width="14" height="5" rx="2.5" fill="#E3BC61"/>
+        
+
+      <!-- Outfit -->
+      
+        <path d="M46 320 C48 258 92 228 160 228 C228 228 272 258 274 320 Z" fill="#EFE6D8"/>
+        <rect x="130" y="216" width="60" height="30" rx="12" fill="#EFE6D8" stroke="#D8C8AE" stroke-width="2"/>
+        <line x1="132" y1="229" x2="188" y2="229" stroke="#D8C8AE" stroke-width="2" opacity="0.7"/>
+        
+
+      <!-- Neck -->
+      <path d="M136 202 L184 202 L186 244 Q160 258 134 244 Z" fill="#DDA782"/>
+      <path d="M136 208 Q160 228 184 208 L184 222 Q160 240 136 222 Z" fill="#BE825E" opacity="0.65"/>
+
+      <!-- Ears -->
+      <ellipse cx="98" cy="158" rx="13" ry="18" fill="#BE825E"/>
+      <ellipse cx="100" cy="158" rx="7" ry="11" fill="#DDA782" opacity="0.65"/>
+      <ellipse cx="222" cy="158" rx="13" ry="18" fill="#BE825E"/>
+      <ellipse cx="220" cy="158" rx="7" ry="11" fill="#DDA782" opacity="0.65"/>
+      
+        <circle cx="97" cy="172" r="2.8" fill="#F2CF78"/>
+        <circle cx="223" cy="172" r="2.8" fill="#F2CF78"/>
+        
+
+      <!-- Head -->
+      <path d="M100 144 C100 100 124 84 160 84 C196 84 220 100 220 144 C220 192 194 220 160 220 C126 220 100 192 100 144 Z" fill="url(#skin-carolina-lucena)"/>
+
+      <!-- Cheek blush -->
+      <ellipse cx="122" cy="176" rx="13" ry="7" fill="#C97062" opacity="0.34"/>
+      <ellipse cx="198" cy="176" rx="13" ry="7" fill="#C97062" opacity="0.34"/>
+      
+
+      <!-- Features -->
+      
+    <path d="M118 136 Q132 128 145 135" fill="none" stroke="#221510" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M175 135 Q188 128 202 136" fill="none" stroke="#221510" stroke-width="3.4" stroke-linecap="round"/>
+    
+      
+      <ellipse cx="132" cy="154" rx="10" ry="11" fill="#FFFFFF"/>
+      <circle cx="132" cy="154" r="6.8" fill="#462E22"/>
+      <circle cx="132" cy="154" r="3.8" fill="#18131A"/>
+      <circle cx="129.5" cy="151" r="2.2" fill="#FFFFFF"/>
+      <circle cx="134.8" cy="156.5" r="1" fill="#FFFFFF" opacity="0.8"/>
+    
+      
+      <ellipse cx="188" cy="154" rx="10" ry="11" fill="#FFFFFF"/>
+      <circle cx="188" cy="154" r="6.8" fill="#462E22"/>
+      <circle cx="188" cy="154" r="3.8" fill="#18131A"/>
+      <circle cx="185.5" cy="151" r="2.2" fill="#FFFFFF"/>
+      <circle cx="190.8" cy="156.5" r="1" fill="#FFFFFF" opacity="0.8"/>
+    
+      
+        <path d="M121 151 Q132 140 143 150" fill="none" stroke="#211A1E" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M177 150 Q188 140 199 151" fill="none" stroke="#211A1E" stroke-width="2.6" stroke-linecap="round"/>
+        
+
+      <!-- Nose -->
+      <path d="M158 158 C154 168 152 174 156 177 Q160 180 165 177" fill="none" stroke="#BE825E" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Mouth -->
+      <path d="M144 193 Q160 203 176 193" fill="none" stroke="#8F4E45" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Front hair -->
+      
+        <path d="M94 148 C94 102 118 76 160 76 C202 76 226 102 226 148 C216 120 200 104 162 96 C126 104 108 120 94 148 Z" fill="#3B2820"/>
+        <line x1="160" y1="78" x2="160" y2="96" stroke="#E0C5B0" stroke-width="2" opacity="0.7"/>
+        <path d="M116 108 C132 94 148 90 158 92" stroke="#634638" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        <path d="M204 108 C188 94 172 90 162 92" stroke="#634638" stroke-width="3" fill="none" opacity="0.5" stroke-linecap="round"/>
+        
+
+      <!-- Glasses & Accessories -->
+      
+        <g stroke="#D4AE57" stroke-width="2.8" fill="#FFFFFF" fill-opacity="0.14">
+          <circle cx="132" cy="154" r="19"/>
+          <circle cx="188" cy="154" r="19"/>
+        </g>
+        <path d="M151 153 Q160 149 169 153" stroke="#D4AE57" stroke-width="2.6" fill="none"/>
+        <line x1="100" y1="150" x2="113" y2="152" stroke="#D4AE57" stroke-width="2.4"/>
+        <line x1="207" y1="152" x2="220" y2="150" stroke="#D4AE57" stroke-width="2.4"/>
+        
+      
+    </g>
+  </g>
+</svg>

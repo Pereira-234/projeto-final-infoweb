@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Logo Infoweb">
+  <circle cx="100" cy="100" r="96" fill="#FFFFFF"/>
+  <circle cx="100" cy="100" r="88" fill="#221D38"/>
+  <path d="M52 140V60h22v80H52zm36-48h60v18H88V92zm0-32h60v18H88V60zm0 64h42v16H88v-16z" fill="#C8A26B"/>
+  <circle cx="144" cy="132" r="9" fill="#FFFFFF"/>
+</svg>

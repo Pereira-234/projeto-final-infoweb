@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Avatar ilustrado de pedro-lucas">
+  <defs>
+    <radialGradient id="bg-pedro-lucas" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#ECCB68"/>
+      <stop offset="100%" stop-color="#A67C1E"/>
+    </radialGradient>
+    <linearGradient id="skin-pedro-lucas" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#F1C8AC"/>
+      <stop offset="28%" stop-color="#DDA782"/>
+      <stop offset="100%" stop-color="#BE825E"/>
+    </linearGradient>
+    <clipPath id="clip-pedro-lucas">
+      <rect width="320" height="320" rx="0"/>
+    </clipPath>
+    <filter id="sh-pedro-lucas" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#140E24" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#clip-pedro-lucas)">
+    <!-- Background -->
+    <rect width="320" height="320" fill="url(#bg-pedro-lucas)"/>
+    <circle cx="64" cy="64" r="56" fill="#FAF0B5" opacity="0.16"/>
+    <circle cx="268" cy="92" r="42" fill="#FAF0B5" opacity="0.14"/>
+    <circle cx="250" cy="248" r="70" fill="#000000" opacity="0.08"/>
+
+    <!-- Character -->
+    <g filter="url(#sh-pedro-lucas)">
+      
+
+      <!-- Outfit -->
+      
+    <path d="M46 320 C48 258 92 228 160 228 C228 228 272 258 274 320 Z" fill="#5F4399"/>
+    <path d="M124 228 C134 252 186 252 196 228" fill="none" stroke="#8C6EC9" stroke-width="8" stroke-linecap="round"/>
+    <path d="M124 232 C134 254 186 254 196 232" fill="none" stroke="#000000" stroke-opacity="0.12" stroke-width="2"/>
+    
+
+      <!-- Neck -->
+      <path d="M136 202 L184 202 L186 244 Q160 258 134 244 Z" fill="#DDA782"/>
+      <path d="M136 208 Q160 228 184 208 L184 222 Q160 240 136 222 Z" fill="#BE825E" opacity="0.65"/>
+
+      <!-- Ears -->
+      <ellipse cx="98" cy="158" rx="13" ry="18" fill="#BE825E"/>
+      <ellipse cx="100" cy="158" rx="7" ry="11" fill="#DDA782" opacity="0.65"/>
+      <ellipse cx="222" cy="158" rx="13" ry="18" fill="#BE825E"/>
+      <ellipse cx="220" cy="158" rx="7" ry="11" fill="#DDA782" opacity="0.65"/>
+      
+
+      <!-- Head -->
+      <path d="M100 144 C100 100 124 84 160 84 C196 84 220 100 220 144 C220 192 194 220 160 220 C126 220 100 192 100 144 Z" fill="url(#skin-pedro-lucas)"/>
+
+      <!-- Cheek blush -->
+      <ellipse cx="122" cy="176" rx="13" ry="7" fill="#C97062" opacity="0.34"/>
+      <ellipse cx="198" cy="176" rx="13" ry="7" fill="#C97062" opacity="0.34"/>
+      
+
+      <!-- Features -->
+      
+    <path d="M118 136 Q132 128 145 135" fill="none" stroke="#111016" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M175 135 Q188 128 202 136" fill="none" stroke="#111016" stroke-width="4.6" stroke-linecap="round"/>
+    
+      
+      <ellipse cx="132" cy="154" rx="10" ry="11" fill="#FFFFFF"/>
+      <circle cx="132" cy="154" r="6.8" fill="#462E22"/>
+      <circle cx="132" cy="154" r="3.8" fill="#18131A"/>
+      <circle cx="129.5" cy="151" r="2.2" fill="#FFFFFF"/>
+      <circle cx="134.8" cy="156.5" r="1" fill="#FFFFFF" opacity="0.8"/>
+    
+      
+      <ellipse cx="188" cy="154" rx="10" ry="11" fill="#FFFFFF"/>
+      <circle cx="188" cy="154" r="6.8" fill="#462E22"/>
+      <circle cx="188" cy="154" r="3.8" fill="#18131A"/>
+      <circle cx="185.5" cy="151" r="2.2" fill="#FFFFFF"/>
+      <circle cx="190.8" cy="156.5" r="1" fill="#FFFFFF" opacity="0.8"/>
+    
+      
+
+      <!-- Nose -->
+      <path d="M158 158 C154 168 152 174 156 177 Q160 180 165 177" fill="none" stroke="#BE825E" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Mouth -->
+      
+        <path d="M140 190 Q160 212 180 190 Z" fill="#FFFFFF" stroke="#8C4A42" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M143 191 Q160 206 177 191" fill="none" stroke="#E5DDD9" stroke-width="1"/>
+        
+
+      <!-- Front hair -->
+      
+        <path d="M96 144 C94 100 118 76 160 74 C202 76 226 100 224 144 C216 118 202 104 182 104 L118 106 C106 108 100 122 96 144 Z" fill="#211F26"/>
+        <path d="M118 88 C142 78 176 78 202 90" stroke="#3E3B4A" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.45"/>
+        
+
+      <!-- Glasses & Accessories -->
+      
+      
+    </g>
+  </g>
+</svg>

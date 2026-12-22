@@ -1,0 +1,231 @@
+/* Hero idêntico ao lado esquerdo da referência image.png */
+.hero {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 58px 0 68px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200, 162, 107, 0.12) 0%, transparent 70%);
+  top: -160px;
+  right: -120px;
+  pointer-events: none;
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+  position: relative;
+  z-index: 1;
+}
+
+.heroText {
+  max-width: 520px;
+}
+
+.heroEyebrow {
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #b7b2c7;
+  margin-bottom: 6px;
+}
+
+.heroTitle {
+  font-family: var(--font-oswald), "Arial Narrow", sans-serif;
+  font-size: clamp(3.1rem, 6vw, 4.7rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 18px;
+}
+
+.heroDesc {
+  font-size: 1.04rem;
+  color: #f0edf7;
+  line-height: 1.62;
+  margin-bottom: 26px;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.heroPhotoCol {
+  display: flex;
+  justify-content: center;
+}
+
+.heroCircle {
+  width: min(330px, 78vw);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid rgba(200, 162, 107, 0.35);
+  box-shadow: var(--shadow-hero);
+  background-color: #161227;
+}
+
+.heroImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 62%;
+}
+
+/* Destaque de fotos reais da turma */
+.photosBand {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 68px 0 74px;
+}
+
+.photosGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.photoTile {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background-color: #151126;
+  box-shadow: var(--shadow-hero);
+}
+
+.photoTileImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.photoTile:hover .photoTileImg {
+  transform: scale(1.06);
+}
+
+.photoTileOverlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 12px 14px;
+  background: linear-gradient(transparent, rgba(16, 12, 30, 0.92));
+}
+
+.photoTileTitle {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.photoTileYear {
+  font-size: 0.76rem;
+  color: var(--gold-light);
+}
+
+.bandCta {
+  display: flex;
+  justify-content: center;
+  margin-top: 34px;
+}
+
+/* Linha do tempo 2023-2026 */
+.timelineSection {
+  background-color: #f6f5f9;
+  padding: 72px 0;
+}
+
+.timelineGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.timelineCard {
+  background-color: #ffffff;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+}
+
+.timelineImgWrap {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.timelineImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.timelineBody {
+  padding: 18px 18px 22px;
+}
+
+.timelineYear {
+  display: inline-block;
+  font-family: var(--font-oswald), sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--gold-dark);
+  margin-bottom: 4px;
+}
+
+.timelineTitle {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--bg-dark);
+  margin-bottom: 8px;
+}
+
+.timelineText {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  line-height: 1.52;
+}
+
+@media (max-width: 960px) {
+  .photosGrid,
+  .timelineGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .heroInner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 34px;
+  }
+
+  .heroText {
+    margin: 0 auto;
+  }
+
+  .heroActions {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .photosGrid,
+  .timelineGrid {
+    grid-template-columns: 1fr;
+  }
+}

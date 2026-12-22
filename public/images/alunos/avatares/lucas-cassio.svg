@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Avatar ilustrado de lucas-cassio">
+  <defs>
+    <radialGradient id="bg-lucas-cassio" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#DE8566"/>
+      <stop offset="100%" stop-color="#8F3F2A"/>
+    </radialGradient>
+    <linearGradient id="skin-lucas-cassio" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#F1C8AC"/>
+      <stop offset="28%" stop-color="#DDA782"/>
+      <stop offset="100%" stop-color="#BE825E"/>
+    </linearGradient>
+    <clipPath id="clip-lucas-cassio">
+      <rect width="320" height="320" rx="0"/>
+    </clipPath>
+    <filter id="sh-lucas-cassio" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#140E24" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#clip-lucas-cassio)">
+    <!-- Background -->
+    <rect width="320" height="320" fill="url(#bg-lucas-cassio)"/>
+    <circle cx="64" cy="64" r="56" fill="#F7BA9F" opacity="0.16"/>
+    <circle cx="268" cy="92" r="42" fill="#F7BA9F" opacity="0.14"/>
+    <circle cx="250" cy="248" r="70" fill="#000000" opacity="0.08"/>
+
+    <!-- Character -->
+    <g filter="url(#sh-lucas-cassio)">
+      
+
+      <!-- Outfit -->
+      
+        <path d="M46 320 C48 258 92 228 160 228 C228 228 272 258 274 320 Z" fill="#273659"/>
+        <path d="M110 232 C122 260 144 270 160 270 C176 270 198 260 210 232 C196 226 178 222 160 222 C142 222 124 226 110 232 Z" fill="#273659" stroke="#000000" stroke-opacity="0.16" stroke-width="2"/>
+        <path d="M132 230 L160 264 L188 230 Z" fill="#FFFFFF" opacity="0.9"/>
+        <line x1="160" y1="248" x2="160" y2="320" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.5"/>
+        <path d="M138 256 L136 296" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+        <path d="M182 256 L184 294" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="136" cy="298" r="3" fill="#FFFFFF"/>
+        <circle cx="184" cy="296" r="3" fill="#FFFFFF"/>
+        
+
+      <!-- Neck -->
+      <path d="M136 202 L184 202 L186 244 Q160 258 134 244 Z" fill="#DDA782"/>
+      <path d="M136 208 Q160 228 184 208 L184 222 Q160 240 136 222 Z" fill="#BE825E" opacity="0.65"/>
+
+      <!-- Ears -->
+      <ellipse cx="98" cy="158" rx="13" ry="18" fill="#BE825E"/>
+      <ellipse cx="100" cy="158" rx="7" ry="11" fill="#DDA782" opacity="0.65"/>
+      <ellipse cx="222" cy="158" rx="13" ry="18" fill="#BE825E"/>
+      <ellipse cx="220" cy="158" rx="7" ry="11" fill="#DDA782" opacity="0.65"/>
+      
+
+      <!-- Head -->
+      <path d="M100 144 C100 100 124 84 160 84 C196 84 220 100 220 144 C220 192 194 220 160 220 C126 220 100 192 100 144 Z" fill="url(#skin-lucas-cassio)"/>
+
+      <!-- Cheek blush -->
+      <ellipse cx="122" cy="176" rx="13" ry="7" fill="#C97062" opacity="0.34"/>
+      <ellipse cx="198" cy="176" rx="13" ry="7" fill="#C97062" opacity="0.34"/>
+      
+
+      <!-- Features -->
+      
+    <path d="M118 136 Q132 128 145 135" fill="none" stroke="#221510" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M175 135 Q188 128 202 136" fill="none" stroke="#221510" stroke-width="4.6" stroke-linecap="round"/>
+    
+      
+      <ellipse cx="132" cy="154" rx="10" ry="11" fill="#FFFFFF"/>
+      <circle cx="132" cy="154" r="6.8" fill="#462E22"/>
+      <circle cx="132" cy="154" r="3.8" fill="#18131A"/>
+      <circle cx="129.5" cy="151" r="2.2" fill="#FFFFFF"/>
+      <circle cx="134.8" cy="156.5" r="1" fill="#FFFFFF" opacity="0.8"/>
+    
+      
+      <ellipse cx="188" cy="154" rx="10" ry="11" fill="#FFFFFF"/>
+      <circle cx="188" cy="154" r="6.8" fill="#462E22"/>
+      <circle cx="188" cy="154" r="3.8" fill="#18131A"/>
+      <circle cx="185.5" cy="151" r="2.2" fill="#FFFFFF"/>
+      <circle cx="190.8" cy="156.5" r="1" fill="#FFFFFF" opacity="0.8"/>
+    
+      
+
+      <!-- Nose -->
+      <path d="M158 158 C154 168 152 174 156 177 Q160 180 165 177" fill="none" stroke="#BE825E" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Mouth -->
+      
+        <path d="M140 190 Q160 212 180 190 Z" fill="#FFFFFF" stroke="#8C4A42" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M143 191 Q160 206 177 191" fill="none" stroke="#E5DDD9" stroke-width="1"/>
+        
+
+      <!-- Front hair -->
+      
+        <path d="M98 144 C94 106 114 82 160 80 C206 82 226 106 222 144 C214 118 198 106 160 104 C122 106 106 118 98 144 Z" fill="#3B2820"/>
+        <path d="M116 90 L118 66 L138 82 L150 58 L166 80 L184 62 L194 84 L212 74 L210 98 Z" fill="#3B2820"/>
+        <path d="M150 64 L160 82 M182 68 L186 84" stroke="#634638" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+        
+
+      <!-- Glasses & Accessories -->
+      
+      
+        <path d="M116 232 C122 254 198 254 204 232" fill="none" stroke="#262833" stroke-width="8" stroke-linecap="round"/>
+        <rect x="108" y="232" width="18" height="32" rx="8" fill="#323545" stroke="#5A6078" stroke-width="2" transform="rotate(-18 117 248)"/>
+        <rect x="194" y="232" width="18" height="32" rx="8" fill="#323545" stroke="#5A6078" stroke-width="2" transform="rotate(18 203 248)"/>
+        <rect x="112" y="238" width="10" height="20" rx="4" fill="#E6B84C" opacity="0.85" transform="rotate(-18 117 248)"/>
+        <rect x="198" y="238" width="10" height="20" rx="4" fill="#E6B84C" opacity="0.85" transform="rotate(18 203 248)"/>
+        
+    </g>
+  </g>
+</svg>

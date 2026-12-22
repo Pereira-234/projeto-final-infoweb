@@ -1,0 +1,34 @@
+.hero {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 58px 0 60px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--gold-light);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-family: var(--font-oswald), sans-serif;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  max-width: 640px;
+  margin: 0 auto;
+  color: var(--text-light-muted);
+  font-size: 1.02rem;
+}
+
+.section {
+  padding: 64px 0 80px;
+  background-color: var(--bg-light);
+}

@@ -1,0 +1,285 @@
+.canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 90;
+}
+
+.cover {
+  min-height: calc(100vh - 76px);
+  background: radial-gradient(circle at top, #36295c 0%, var(--bg-dark) 55%, #161227 100%);
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 64px 24px;
+}
+
+.coverBox {
+  max-width: 680px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(200, 162, 107, 0.35);
+  border-radius: 28px;
+  padding: 48px 36px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.coverBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(200, 162, 107, 0.16);
+  color: var(--gold-light);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.coverTitle {
+  font-family: var(--font-oswald), sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.coverText {
+  font-size: 1.05rem;
+  color: var(--text-light-muted);
+  margin-bottom: 30px;
+  line-height: 1.65;
+}
+
+.coverActions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Conteúdo revelado */
+.hero {
+  background: radial-gradient(circle at top right, #432f75 0%, var(--bg-dark) 52%, #18132b 100%);
+  color: var(--text-light);
+  padding: 80px 0 72px;
+  text-align: center;
+}
+
+.heroInner {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.heroTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gold-light);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.heroTitle {
+  font-family: var(--font-oswald), sans-serif;
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
+  color: var(--gold);
+  line-height: 1.08;
+  margin-bottom: 18px;
+}
+
+.heroSubtitle {
+  font-size: 1.12rem;
+  color: #e9e6f3;
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+.letterSection {
+  background-color: var(--bg-light);
+  padding: 68px 0;
+}
+
+.letterCard {
+  max-width: 860px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #f8f5ef 0%, #f1ecf8 100%);
+  border: 1.5px solid rgba(200, 162, 107, 0.45);
+  border-radius: 28px;
+  padding: 40px 44px;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.letterText {
+  font-size: 1.08rem;
+  color: #2f2a3d;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.signature {
+  font-family: var(--font-oswald), sans-serif;
+  font-size: 1.45rem;
+  color: var(--purple-btn);
+  letter-spacing: 0.02em;
+}
+
+.professorsSection {
+  background-color: #f7f6fa;
+  padding: 72px 0;
+}
+
+.profGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.profCard {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 32px 26px;
+  box-shadow: var(--shadow-soft);
+  border-top: 5px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profPhotoWrap {
+  width: 124px;
+  height: 124px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid var(--gold);
+  margin-bottom: 18px;
+  box-shadow: 0 10px 22px rgba(34, 29, 56, 0.16);
+}
+
+.profPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profTag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold-dark);
+  background-color: rgba(200, 162, 107, 0.16);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 10px;
+}
+
+.profName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--bg-dark);
+  margin-bottom: 4px;
+}
+
+.profDisc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.profTitle {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--purple-btn);
+  margin-bottom: 14px;
+}
+
+.profMessage {
+  font-size: 0.92rem;
+  color: #3a3548;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.profQuote {
+  margin-top: auto;
+  width: 100%;
+  background-color: #f3f1f8;
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-style: italic;
+  font-size: 0.86rem;
+  color: #463c63;
+}
+
+.memoriesSection {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 72px 0;
+}
+
+.memoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.memoryCard {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  box-shadow: var(--shadow-hero);
+}
+
+.memoryImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memoryOverlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 18px 20px;
+  background: linear-gradient(transparent, rgba(16, 12, 30, 0.92));
+}
+
+.memoryTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--gold-light);
+}
+
+.memoryText {
+  font-size: 0.86rem;
+  color: #e6e3f0;
+}
+
+@media (max-width: 960px) {
+  .profGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .memoriesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .letterCard {
+    padding: 28px 22px;
+  }
+}
